@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarika | Portfolio</title>
+  <style>
+    /* ===== Google Fonts ===== */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      color: #fff;
+      background: linear-gradient(-45deg, #1e1e2f, #2c3e50, #1f1c2c, #3a1c71);
+      background-size: 400% 400%;
+      animation: gradientBG 12s ease infinite;
+      overflow-x: hidden;
+    }
+
+    @keyframes gradientBG {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(0,0,0,0.6);
+      padding: 15px 50px;
+      display: flex; justify-content: space-between; align-items: center;
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      color: #ffcc70;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffcc70;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 10%;
+    }
+
+    /* Home */
+    #home {
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+    }
+    #home h2 {
+      font-size: 3rem;
+      color: #ffcc70;
+      text-shadow: 0 0 20px rgba(255,204,112,0.8);
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% {transform: translateY(0);}
+      50% {transform: translateY(-10px);}
+      100% {transform: translateY(0);}
+    }
+
+    /* About */
+    #about {
+      text-align: center;
+    }
+    #about h2 {
+      margin-bottom: 20px;
+      font-size: 2rem;
+      color: #ffcc70;
+    }
+    #about p {
+      max-width: 700px;
+      margin: auto;
+      line-height: 1.6;
+      font-size: 1.1rem;
+    }
+
+    /* Projects */
+    #projects {
+      text-align: center;
+    }
+    #projects h2 {
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #ffcc70;
+    }
+    .project-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+    }
+    .card h3 {
+      padding: 15px;
+    }
+
+    /* Contact */
+    #contact {
+      text-align: center;
+    }
+    #contact h2 {
+      margin-bottom: 20px;
+      color: #ffcc70;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      display: flex; flex-direction: column;
+      gap: 15px;
+    }
+
+
+    
+    .project1{
+      color: #fff;
+    }
+
+    .project2{
+      color: #fff;
+    }
+
+
+
+    input, textarea {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+    }
+    button {
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #ffcc70;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ffaa33;
+    }
+    .socials {
+      margin-top: 20px;
+    }
+    .socials a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+    .socials a:hover {
+      color: #ffcc70;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.7);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 10px;
+      }
+      #home h2 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <h1>Sarika</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Hi, My Name is Sarika</h2>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am Sarika, a passionate developer who loves to build creative and innovative projects.
+      My interests lie in web design, development, and creating modern solutions with clean,
+      user-friendly interfaces. With dedication and curiosity, I continuously learn new
+      technologies and improve my skills. My goal is to contribute meaningful work that
+      makes an impact and inspires others in the field of technology. I enjoy collaborating,
+      problem-solving, and pushing my boundaries to grow both personally and professionally.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="card">
+        <img src="/project1.png" alt="Project 1">
+        <a href="#home" class="project1"><h3>Project 1</h3></a>
+      </div>
+      <div class="card">
+        <img src="/project2.png" alt="Project 2">
+        <a href="https://chatbot4th.netlify.app/" class="project2"><h3>Project 2</h3></a>
+      </div>
+      <!-- <div class="card">
+        <img src="" alt="Project 3">
+        <h3>Project 3</h3>
+      </div>
+      <div class="card">
+        <img src="" alt="Project 4">
+        <h3>Project 4</h3>
+      </div> -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <div class="socials">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sarika | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
